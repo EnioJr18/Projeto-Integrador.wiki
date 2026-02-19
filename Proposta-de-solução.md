@@ -1,1 +1,1 @@
-Ainda em analisa
+Ainda em análise pela equipe
