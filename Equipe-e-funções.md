@@ -7,7 +7,7 @@ Back-end (2):
 
 Front-end (2):
 - Jean Correia
-- ⁠Kelven
+- ⁠Kelven Terto
 
 Engenheiro de Qualidade (1):
 - Matheus Henrique
