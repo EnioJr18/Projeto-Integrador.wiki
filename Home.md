@@ -1,0 +1,3 @@
+Bem-vindo ao Wiki da CívIA!
+
+O projeto a ser desenvolvido pelos estudantes consiste na criação de uma plataforma gratuita e de código aberto, denominada CívIA, voltada ao apoio da sociedade no acesso a informações sobre serviços públicos e direitos sociais. A plataforma tem caráter extensionista, buscando gerar impacto social positivo ao facilitar o acesso da população a serviços essenciais, como saúde, educação, assistência social e mobilidade urbana, por meio de uma interface digital acessível e de mecanismos de inteligência artificial capazes de interpretar perguntas em linguagem natural e oferecer recomendações personalizadas. O produto final deverá ser disponibilizado gratuitamente, incentivando a reutilização, manutenção e evolução por parte da comunidade.
