@@ -8,7 +8,7 @@ O SIGEO-PS é uma plataforma web (SaaS) que permite:
 🤝 Conectar organizadores e participantes
 📊 Monitorar impacto social
 🤖 Utilizar IA para recomendação e organização inteligente
-
+<br>
 👉 Em uma frase para facilitar a explicação:
 “Um sistema que organiza, divulga e otimiza ações sociais usando geolocalização e inteligência artificial.”
 
