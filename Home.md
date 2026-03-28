@@ -1,3 +1,14 @@
-Bem-vindo ao Wiki da CívIA!
+🧭 SIGEO-PS
+Sistema de Informação Geográfica de Projetos Sociais
 
-O projeto a ser desenvolvido pelos estudantes consiste na criação de uma plataforma gratuita e de código aberto, denominada CívIA, voltada ao apoio da sociedade no acesso a informações sobre serviços públicos e direitos sociais. A plataforma tem caráter extensionista, buscando gerar impacto social positivo ao facilitar o acesso da população a serviços essenciais, como saúde, educação, assistência social e mobilidade urbana, por meio de uma interface digital acessível e de mecanismos de inteligência artificial capazes de interpretar perguntas em linguagem natural e oferecer recomendações personalizadas. O produto final deverá ser disponibilizado gratuitamente, incentivando a reutilização, manutenção e evolução por parte da comunidade.
+<br>
+🎯 1. Visão do Sistema
+O SIGEO-PS é uma plataforma web (SaaS) que permite:
+📍 Mapear projetos sociais (eventos, ações, campanhas)
+🤝 Conectar organizadores e participantes
+📊 Monitorar impacto social
+🤖 Utilizar IA para recomendação e organização inteligente
+
+👉 Em uma frase para facilitar a explicação:
+“Um sistema que organiza, divulga e otimiza ações sociais usando geolocalização e inteligência artificial.”
+
